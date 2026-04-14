@@ -1,2 +1,20 @@
-# RH-Pixel-Solution-IT
-RH Pixel is a trusted image editing service &amp; web design  provider focused on delivering high-quality clipping paths and photo editing solutions. We help online stores, photographers, and agencies improve their visuals with clean and professional edits.
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
+
+# Run and deploy your AI Studio app
+
+This contains everything you need to run your app locally.
+
+View your app in AI Studio: https://ai.studio/apps/51c49b7b-2bbe-46f8-82bd-6c3a2d7a35fe
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
